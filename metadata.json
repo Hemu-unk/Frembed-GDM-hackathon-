@@ -1,0 +1,5 @@
+{
+  "name": "SiliconPath HDL Debugger",
+  "description": "Deterministic, rule-based HDL analysis and learning platform for RTL students. Static analysis, Latch detection, FSM extraction, and CDC verification.",
+  "requestFramePermissions": []
+}
